@@ -1,4 +1,4 @@
-<form action="calculator.php" method="post">
+<form action="calculator_get.php" method="post">
     <input name="a">
     <input name="b">
     <select name="oper">
@@ -11,5 +11,5 @@
     <button>Добавить</button>
 </form>
 <?php
-// $res = require("calculator.php");
+// $res = require("calculator_get.php");
 print_r($_GET);
