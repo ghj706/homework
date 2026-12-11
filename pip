@@ -1,0 +1,19 @@
+<form action="index.php" method="get">
+    <input name="name">
+    <input name="city">
+    <button>Показать</button>
+</form>
+<?php
+$a= $_GET['name'] ?? '';
+if(!empty($_GET['name'])){
+    echo"Привет, $a ";
+} else {
+    echo"Привет, гость";
+}
+
+$b= $_GET['city'] ?? '';
+if ((!empty($_GET['name'])) or (!empty($_GET['city']))){
+    echo"Заполните имя и город";
+} else {
+    echo"$a, ваш город - $b";
+}
