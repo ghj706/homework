@@ -16,13 +16,12 @@ if (isset($_GET['name'])){
 
 echo"
 2. ";
-$t= $_GET['name'] ??"";
-if (isset($_GET['name']) == false or isset($_GET['city']) == false){
-    echo "Заполните имя и город";
-} else {
+$t= $_GET['city'] ??"";
+if ((isset($_GET['name'])) and (isset($_GET['city']))){
     echo"$q, ваш город - $t";
+} else {
+    echo "Заполните имя и город";
 }
-
 
 
 
